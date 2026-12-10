@@ -4,8 +4,8 @@ import { makeColors } from './make-colors.js'
 
 // Everforest Light, bản tươi:
 // - thanh menu và các bảng của app: xanh ngọc xám, đậm hơn hẳn khung chat
-// - khung chat: xanh mint kem tươi sáng, khác màu menu (lấy từ backdrop)
-// - chữ: xanh rêu rất đậm, rõ nét
+// - khung chat: trắng đen đơn giản, trắng ngà dịu (lấy từ backdrop)
+// - chữ: đen than, rõ nét
 const { theme, problems } = makeColors({
   label: 'Everforest Light tươi',
   only: 'light',
@@ -27,20 +27,20 @@ const { theme, problems } = makeColors({
 const BASE: ThemeSetArgs = {
   colors: theme,
   overrideColorScheme: 'light',
-  backdrop: { gradient: { angle: 170, stops: ['#eef4e2', '#ebf2df', '#e7efda'] } },
+  backdrop: { gradient: { angle: 170, stops: ['#f1f1ee', '#efefec', '#ededea'] } },
 }
 
-const CHAT_TEXT = '#1f2a22'
+const CHAT_TEXT = '#1c1c1c'
 
 const LOOK: ThemeSetArgs = {
   ...BASE,
   style: {
     Text: { fontFamily: ['sans'], fontSize: 17, lineHeight: 28, fontWeight: 'medium', color: CHAT_TEXT },
-    Heading: { fontWeight: 'bold', color: '#245a3d' },
+    Heading: { fontWeight: 'bold', color: '#111111' },
     UserMessage: {
-      color: '#18221a',
-      backgroundColor: '#d5e8c8',
-      borderColor: '#b4d0a2',
+      color: '#161616',
+      backgroundColor: '#e3e3e0',
+      borderColor: '#cfcfcb',
       borderWidth: 1,
       radius: 14,
       paddingX: 16,
@@ -48,14 +48,14 @@ const LOOK: ThemeSetArgs = {
     },
     AssistantMessage: {
       color: CHAT_TEXT,
-      backgroundColor: '#f4f7ec',
-      borderColor: '#cfdcbf',
+      backgroundColor: '#f6f6f3',
+      borderColor: '#dcdcd8',
       borderWidth: 1,
       radius: 12,
       paddingX: 18,
       paddingY: 14,
     },
-    ToolUse: { color: '#2f3b32', backgroundColor: '#e2ebd5', radius: 8, paddingX: 10 },
+    ToolUse: { color: '#333333', backgroundColor: '#e8e8e5', radius: 8, paddingX: 10 },
   },
 }
 

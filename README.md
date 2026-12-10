@@ -1,8 +1,8 @@
 # diu-mat: theme dịu mắt cho Claude
 
 Theme cho tab Code của ứng dụng Claude Desktop (và app di động), tông Everforest Light:
-khung chat xanh mint kem tươi sáng, thanh menu bên trái xanh ngọc xám đậm hơn,
-chữ xanh rêu rất đậm, độ đậm medium, cỡ 17, giãn dòng 28, tin nhắn có khung bo tròn
+khung chat trắng đen đơn giản (trắng ngà dịu), thanh menu bên trái xanh ngọc xám đậm hơn,
+chữ đen than, độ đậm medium, cỡ 17, giãn dòng 28, tin nhắn có khung bo tròn
 màu riêng. Giúp đỡ mỏi mắt khi làm việc lâu. Theme không áp dụng cho terminal.
 
 ## Cài đặt
