@@ -1,0 +1,5 @@
+{
+  "name": "kenvin88-themes",
+  "owner": { "name": "Kenvin88" },
+  "plugins": [{ "name": "diu-mat", "source": "./" }]
+}
