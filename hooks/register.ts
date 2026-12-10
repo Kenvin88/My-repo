@@ -2,23 +2,23 @@ import type { Register, ThemeSetArgs } from 'claude-code'
 
 import { makeColors } from './make-colors.js'
 
-// Everforest Light, bản tươi:
-// - thanh menu và các bảng của app: xanh ngọc xám, đậm hơn hẳn khung chat
+// Trắng đen dịu mắt:
+// - thanh menu và các bảng của app: xám trung tính, đậm hơn hẳn khung chat
 // - khung chat: trắng đen đơn giản, trắng ngà dịu (lấy từ backdrop)
 // - chữ: đen than, rõ nét
 const { theme, problems } = makeColors({
-  label: 'Everforest Light tươi',
+  label: 'Trắng đen dịu',
   only: 'light',
-  roles: { accent: '#35a77c', danger: '#f85552', success: '#8da101', warning: '#dfa000', pro: '#df69ba' },
+  roles: { accent: '#3b5b7a', danger: '#f85552', success: '#8da101', warning: '#dfa000', pro: '#df69ba' },
   light: {
     gray: {
       anchors: {
-        'surface-0': '#a8bfb4', // thanh menu: xanh ngọc xám, đậm hơn hẳn khung chat
-        'surface-2': '#dce7e1',
-        'surface-3': '#dce7e1',
-        'text-primary': '#1e2821',
-        'text-secondary': '#2f3b32',
-        'text-muted': '#3c483f',
+        'surface-0': '#babab6', // thanh menu: xám đậm, mức đậm nhất app còn chịu hiển thị
+        'surface-2': '#e4e4e1',
+        'surface-3': '#e4e4e1',
+        'text-primary': '#1a1a1a',
+        'text-secondary': '#2e2e2e',
+        'text-muted': '#3d3d3d',
       },
     },
   },
